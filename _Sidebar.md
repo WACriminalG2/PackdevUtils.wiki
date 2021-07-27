@@ -1,0 +1,3 @@
+# VSCode Snippets
+* [Masterful Machinery](https://github.com/WACriminalG2/PackdevUtils/wiki/Masterful-Machinery-Utilities)
+* [Open Terrain Generator](https://github.com/WACriminalG2/PackdevUtils/wiki/OTG-Utilities)
