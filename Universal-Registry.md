@@ -66,6 +66,8 @@ Documentation coming soon.
 |Macaw's Bridges|🧱|⛏️|---|---|
 |Macaw's Doors|🧱|⛏️|---|---|
 |Macaw's Fences|🧱|⛏️|---|---|
+|Macaw's Furniture|🧱|⛏️|🐈|---|
+|Macaw's Lights|🧱|⛏️|---|---|
 |Macaw's Roofs|🧱|⛏️|---|---|
 |Macaw's Trapdoors|🧱|⛏️|---|---|
 |Macaw's Windows|🧱|⛏️|---|---|
@@ -77,11 +79,12 @@ Documentation coming soon.
 |Mystical Agradditions|🧱|⛏️|---|---|
 |Mystical Agriculture|🧱|⛏️|---|---|
 |Mystical World|🧱|⛏️|🐈|🧪|
-|Nature's Aura|🧱|⛏️|---|🧪|
+|Nature's Aura|🧱|⛏️|🐈|🧪|
 |Neapolitan|🧱|⛏️|🐈|🧪|
 |Pam's HarvestCraft 2|🧱|⛏️|---|---|
 |Pandora's Creatures|🧱|⛏️|🐈|---|
 |Paraglider|🧱|⛏️|🐈|🧪|
+|Patchouli|---|⛏️|---|---|
 |Project Rankine|🧱|⛏️|🐈|🧪|
 |Psi|🧱|⛏️|🐈|---|
 |Quark|🧱|⛏️|🐈|🧪|
