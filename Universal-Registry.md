@@ -102,7 +102,7 @@ Documentation coming soon.
 |Quark|🧱|⛏️|🐈|🧪|---|---|
 |Rats|🧱|⛏️|🐈|---|---|---|
 |Refined Storage|🧱|⛏️|---|---|---|---|
-|Resourceful Bees|🧱|⛏️|🐈|---|---|---|
+|Resourceful Bees|🧱|⛏️|🐈|🧪|---|---|
 |RF Tools Base|🧱|⛏️|---|---|---|---|
 |Schools of Magic|🧱|⛏️|---|---|---|---|
 |Silent's Gems 3|🧱|⛏️|🐈|🧪|---|---|
