@@ -1,6 +1,6 @@
 Documentation coming soon.
 
-| Mod | Blocks | Items | Entities | Potions | Enchantments | Biomes |
+| Mod | Blocks | Items | Entities | Potions | Enchant | Biomes |
 |-----|--------|-------|----------|---------|--------------|--------|
 |Abnormals Core|---|---|🐈|---|---|---|
 |Abundance|🧱|⛏️|---|🧪|---|🗺️|
