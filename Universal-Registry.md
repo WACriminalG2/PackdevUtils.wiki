@@ -1,7 +1,7 @@
 Documentation coming soon.
 
-| Mod | Blocks | Items | Entities | Potions | Enchant | Biomes |
-|-----|--------|-------|----------|---------|--------------|--------|
+|Mod|Block|Item|Entity|Potion|Enchant|Biome|
+|---|-----|----|------|------|-------|-----|
 |Abnormals Core|---|---|🐈|---|---|---|
 |Abundance|🧱|⛏️|---|🧪|---|🗺️|
 |Advanced Rocketry|🧱|⛏️|🐈|---|---|---|
