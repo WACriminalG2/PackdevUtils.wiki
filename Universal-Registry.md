@@ -110,7 +110,7 @@ Documentation coming soon.
 |Sophisticated Backpacks|🧱|⛏️|---|---|---|---|
 |Storage Drawers|🧱|⛏️|---|---|---|---|
 |Supplementaries|🧱|⛏️|🐈|---|---|---|
-|Tetra|🧱|⛏️|---|---|---|---|
+|Tetra|🧱|⛏️|🐈|🧪|---|---|
 |The One Probe|---|⛏️|---|---|---|---|
 |Thermal Series|🧱|⛏️|🐈|---|---|---|
 |Tinker's Construct|🧱|⛏️|🐈|🧪|---|---|
