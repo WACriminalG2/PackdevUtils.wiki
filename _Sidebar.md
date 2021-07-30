@@ -1,4 +1,4 @@
-# VSCode Snippets
+# VSCode Extension
 * [Masterful Machinery](https://github.com/WACriminalG2/PackdevUtils/wiki/Masterful-Machinery-Utilities)
 * [Open Terrain Generator](https://github.com/WACriminalG2/PackdevUtils/wiki/OTG-Utilities)
 * [Universal Registry](https://github.com/WACriminalG2/PackdevUtils/wiki/Universal-Registry)
