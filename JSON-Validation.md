@@ -28,6 +28,19 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 | ------ | ----------- |
 | Cooking | ``*/data/*/crock_pot/*.json`` |
 
+# Ex Nihilo Sequentia
+| Schema | Folder Path |
+| ------ | ----------- |
+| Compost | ``*/exnihilosequentia/recipes/compost/*.json`` |
+| Crook | ``*/exnihilosequentia/recipes/crook/*.json`` |
+| Crucible | ``*/exnihilosequentia/recipes/crucible/*.json`` |
+| Fluid-Item Transformation | ``*/exnihilosequentia/recipes/fluid_item/*.json`` |
+| Fluid-On-Top Transformation | ``*/exnihilosequentia/recipes/fluid_on_top/*.json`` |
+| Fluid Transformation | ``*/exnihilosequentia/recipes/fluid_transform/*.json`` |
+| Hammer | ``*/exnihilosequentia/recipes/hammer/*.json`` |
+| Heat | ``*/exnihilosequentia/recipes/heat/*.json`` |
+| Sieve | ``*/exnihilosequentia/recipes/sieve/*.json`` |
+
 # Immersive Portals
 | Schema | Folder Path |
 | ------ | ----------- |
@@ -46,6 +59,13 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 | Creatures | ``*/config/lycanitesmobs/creatures/*.json`` |
 | Elements | ``*/config/lycanitesmobs/elements/*.json`` |
 | Spawners | ``*/config/lycanitesmobs/spawners/*.json`` |
+
+# Masterful Machinery
+| Schema | Folder Path |
+| ------ | ----------- |
+| Controller | ``*/masterful_machinery/controllers/*.json`` |
+| Process | ``*/mm/recipes/*.json`` |
+| Structure | ``*/mm/recipes/structures/*.json`` |
 
 # Minecraft
 | Schema | Folder Path |
@@ -81,6 +101,11 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 | Schema | Folder Path |
 | ------ | ----------- |
 | Token Enchanting | ``*/silentgems/recipes/token_enchanting/*.json`` |
+
+# Solar Cooker
+| Schema | Folder Path |
+| ------ | ----------- |
+| Solar Cooking | ``*/data/*solarcooker/recipes/*.json`` |
 
 # Spoiled
 | Schema | Folder Path |
