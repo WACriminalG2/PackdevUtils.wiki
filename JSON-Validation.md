@@ -23,6 +23,8 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 | ------ | ----------- |
 | Preset | ``*/config/cavegenerator/presets/*.json or .jsonc`` |
 
+As VScode is unable to apply regular JSON schema validation to HJSON and CAVE files, you'll want to temporarily use a .json or .jsonc extension for your presets while editing them. Do note that schema validation is unable to include some of CG's more advanced features such as variables, functions, and imports. For best results with CG, use its native file format and syntax. This schema validation is intended as a learning tool for new CG preset developers and an in-editor reference tool. There are other extensions available on VScode that will allow you to freely convert files between json and hjson syntax.
+
 # Compact Crafting
 | Schema | Folder Path |
 | ------ | ----------- |
