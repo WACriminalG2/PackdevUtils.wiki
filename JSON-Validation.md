@@ -18,6 +18,11 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 | Decrees | ``*/bounties/decrees/*.json`` |
 | Pools | ``*/bounties/pools/*.json`` |
 
+# Cave Generator
+| Schema | Folder Path |
+| ------ | ----------- |
+| Preset | ``*/config/cavegenerator/presets/*.json or .jsonc`` |
+
 # Compact Crafting
 | Schema | Folder Path |
 | ------ | ----------- |
