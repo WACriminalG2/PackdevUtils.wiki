@@ -3,11 +3,11 @@ The Packdev Utils VScode extension provides JSON schema validation for various d
 # AgriCraft
 | Schema | Folder Path |
 | ------ | ----------- |
-| Fertilizer | ``*/agricraft/json/default/*_fertilizer.json`` |
-| Mutation | ``*/agricraft/json/default/*_mutation.json`` |
-| Plant | ``*/agricraft/json/default/*_plant.json`` |
-| Soil | ``*/agricraft/json/default/*_soil.json`` |
-| Weed | ``*/agricraft/json/default/*_weed.json`` |
+| Fertilizer | ``*/agricraft/json/defaults/*_fertilizer.json`` |
+| Mutation | ``*/agricraft/json/defaults/*_mutation.json`` |
+| Plant | ``*/agricraft/json/defaults/*_plant.json`` |
+| Soil | ``*/agricraft/json/defaults/*_soil.json`` |
+| Weed | ``*/agricraft/json/defaults/*_weed.json`` |
 
 
 # Architect's Palette
