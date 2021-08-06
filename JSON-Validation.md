@@ -104,6 +104,11 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Honey | ``*/resourcefulbees/honey/*.json`` |
 | Traits | ``*/resourcefulbees/traits/*.json`` |
 
+# Scavenge
+| Schema | Folder Path |
+| ------ | ----------- |
+| Script | ``*/scavenge_scripts/*.json`` |
+
 # Silent's Gems 3
 | Schema | Folder Path |
 | ------ | ----------- |
