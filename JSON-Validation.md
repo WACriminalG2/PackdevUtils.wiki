@@ -1,5 +1,15 @@
 The Packdev Utils VScode extension provides JSON schema validation for various datapack files, including both vanilla and modded resources. Each schema is automatically assigned to files based on their folder path, so you can edit multiple types of resources within the same workspace and have their schema automatically detected. See below a list of currently supported schemas, along with their needed folder paths.
 
+# AgriCraft
+| Schema | Folder Path |
+| ------ | ----------- |
+| Fertilizer | ``*/agricraft/json/default/*_fertilizer.json`` |
+| Mutation | ``*/agricraft/json/default/*_mutation.json`` |
+| Plant | ``*/agricraft/json/default/*_plant.json`` |
+| Soil | ``*/agricraft/json/default/*_soil.json`` |
+| Weed | ``*/agricraft/json/default/*_weed.json`` |
+
+
 # Architect's Palette
 | Schema | Folder Path |
 | ------ | ----------- |
