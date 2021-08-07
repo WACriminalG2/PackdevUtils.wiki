@@ -45,6 +45,13 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | ------ | ----------- |
 | Cooking | ``*/data/*/crock_pot/*.json`` |
 
+# Custom Machinery
+| Schema | Folder Path |
+| ------ | ----------- |
+| Machine | ``*/data/*/machines/*.json`` |
+| Recipe | ``*/recipes/custommachinery/*.json`` |
+| Upgrade | ``*/data/*/upgrades/*_upgrade.json`` |
+
 # Ex Nihilo Sequentia
 | Schema | Folder Path |
 | ------ | ----------- |
