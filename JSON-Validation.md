@@ -65,6 +65,14 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Heat | ``*/exnihilosequentia/recipes/heat/*.json`` |
 | Sieve | ``*/exnihilosequentia/recipes/sieve/*.json`` |
 
+# Extended Crafting
+| Schema | Folder Path |
+| ------ | ----------- |
+| Combination Crafting | ``*/recipes/extendedcrafting/combination/*.json`` |
+| Compression Crafting | ``*/recipes/extendedcrafting/compression/*.json`` |
+| Ender Crafting | ``*/recipes/extendedcrafting/ender_crafting/*.json`` |
+| Singularity | ``*/config/extendedcrafting/singularities/*.json`` |
+
 # Immersive Portals
 | Schema | Folder Path |
 | ------ | ----------- |
@@ -76,6 +84,11 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Spawn.json | ``*/config/incontrol/spawn.json`` |
 | Spawner.json | ``*/config/incontrol/spawner.json`` |
 | SummonAid.json | ``*/config/incontrol/summonaid.json`` |
+
+# Iron Jetpacks
+| Schema | Folder Path |
+| ------ | ----------- |
+| Jetpack | ``*/config/ironjetpacks/jetpacks/*.json`` |
 
 # Lycanite's Mobs
 | Schema | Folder Path |
@@ -100,7 +113,22 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 # Mystic Alchemy
 | Schema | Folder Path |
 | ------ | ----------- |
-| Potion Ingredients | ``*/mysticalchemy/recipes/ingredients/*.json`` |
+| Potion Ingredient | ``*/mysticalchemy/recipes/ingredients/*.json`` |
+
+# Mystical Agriculture
+| Schema | Folder Path |
+| ------ | ----------- |
+| Infusion Recipe | ``*/recipes/mysticalagriculture/infusion/*.json`` |
+| Reprocessing Recipe | ``*/recipes/mysticalagriculture/reprocessing/*.json`` |
+| Soul Extraction Recipe | ``*/recipes/mysticalagriculture/soul_extraction/*.json`` |
+
+# Mystical Customization
+| Schema | Folder Path |
+| ------ | ----------- |
+| Crop | ``*/config/mysticalcustomization/crops/*.json`` |
+| Crop Tier | ``*/config/mysticalcustomization/tiers/*.json`` |
+| Crop Type | ``*/config/mysticalcustomization/types/*.json`` |
+| Mob Soul Type | ``*/config/mysticalcustomization/mobsoultypes/*.json`` |
 
 # Origins
 | Schema | Folder Path |
