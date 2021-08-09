@@ -73,6 +73,11 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Ender Crafting | ``*/recipes/extendedcrafting/ender_crafting/*.json`` |
 | Singularity | ``*/config/extendedcrafting/singularities/*.json`` |
 
+# Farming for Blockheads
+| Schema | Folder Path |
+| ------ | ----------- |
+| Market Registry | ``*/data/*/farmingforblockheads_compat/*.json`` or ``*/config/farmingforblockheads/MarketRegistry.json`` |
+
 # Immersive Portals
 | Schema | Folder Path |
 | ------ | ----------- |
