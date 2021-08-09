@@ -153,6 +153,13 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Origins | ``*/data/*/origins/*.json`` |
 | Powers | ``*/data/*/powers/*.json`` |
 
+# Patchouli
+| Schema | Folder Path |
+| ------ | ----------- |
+| Book | ``*/patchouli_books/*/book.json`` |
+| Category | ``*/patchouli_books/*/categories/*.json`` |
+| Entry | ``*/patchouli_books/*/entries/*.json`` |
+
 # Project Rankine
 | Schema | Folder Path |
 | ------ | ----------- |
