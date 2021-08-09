@@ -73,10 +73,21 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Ender Crafting | ``*/recipes/extendedcrafting/ender_crafting/*.json`` |
 | Singularity | ``*/config/extendedcrafting/singularities/*.json`` |
 
+# Farmer's Delight
+| Schema | Folder Path |
+| ------ | ----------- |
+| Cooking Pot Recipe | ``*/recipes/farmersdelight/cooking/*.json`` |
+| Cutting Board Recipe | ``*/recipes/farmersdelight/cutting/*.json`` |
+
 # Farming for Blockheads
 | Schema | Folder Path |
 | ------ | ----------- |
 | Market Registry | ``*/data/*/farmingforblockheads_compat/*.json`` or ``*/config/farmingforblockheads/MarketRegistry.json`` |
+
+# Immersive Engineering
+| Schema | Folder Path |
+| ------ | ----------- |
+| Cloche | ``*/recipes/immersiveengineering/cloche/*.json`` |
 
 # Immersive Portals
 | Schema | Folder Path |
@@ -178,3 +189,8 @@ As VScode is unable to apply regular JSON schema validation to HJSON and CAVE fi
 | Schema | Folder Path |
 | ------ | ----------- |
 | Materials | ``*/tetra/materials/*.json`` |
+
+# Tips
+| Schema | Folder Path |
+| ------ | ----------- |
+| Tooltip | ``*/assets/*/tips/*.json`` |
